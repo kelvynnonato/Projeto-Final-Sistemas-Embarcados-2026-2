@@ -1,0 +1,1 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["aligned","bitflags","block_device_driver","embassy_net_driver","embassy_usb_synopsys_otg","embedded_storage_async","sdio_host","stm32_fmc"]}

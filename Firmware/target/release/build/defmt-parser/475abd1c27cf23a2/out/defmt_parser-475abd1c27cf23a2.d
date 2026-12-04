@@ -1,0 +1,9 @@
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\release\build\defmt-parser/475abd1c27cf23a2\out\defmt_parser-475abd1c27cf23a2.d: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\display_hint.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\types.rs
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\release\build\defmt-parser/475abd1c27cf23a2\out\libdefmt_parser-475abd1c27cf23a2.rlib: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\display_hint.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\types.rs
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\release\build\defmt-parser/475abd1c27cf23a2\out\libdefmt_parser-475abd1c27cf23a2.rmeta: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\display_hint.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\types.rs
+
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\lib.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\display_hint.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\defmt-parser-1.1.0\src\types.rs:

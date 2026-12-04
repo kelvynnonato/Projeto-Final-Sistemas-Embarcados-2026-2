@@ -1,0 +1,10 @@
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\thumbv7em-none-eabihf\release\build\log/b001a445b878f62d\out\log-b001a445b878f62d.d: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\thumbv7em-none-eabihf\release\build\log/b001a445b878f62d\out\liblog-b001a445b878f62d.rlib: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\thumbv7em-none-eabihf\release\build\log/b001a445b878f62d\out\liblog-b001a445b878f62d.rmeta: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs
+
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\lib.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\macros.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\serde.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\log-0.4.35\src\__private_api.rs:

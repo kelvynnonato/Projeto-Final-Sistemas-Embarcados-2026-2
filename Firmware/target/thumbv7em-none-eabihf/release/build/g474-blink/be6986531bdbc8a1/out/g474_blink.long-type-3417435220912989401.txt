@@ -1,0 +1,1 @@
+stm32g4xx_hal::pwm::Pwm<Periph<stm32g4xx_hal::stm32::tim2::RegisterBlock, 1073741824>, C2, ComplementaryImpossible, stm32g4xx_hal::pwm::ActiveHigh, stm32g4xx_hal::pwm::ActiveHigh>

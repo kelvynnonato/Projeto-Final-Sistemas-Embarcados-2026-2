@@ -1,0 +1,9 @@
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\release\build\critical-section/fc5dfa5d501b3493\out\critical_section-fc5dfa5d501b3493.d: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\release\build\critical-section/fc5dfa5d501b3493\out\libcritical_section-fc5dfa5d501b3493.rlib: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\release\build\critical-section/fc5dfa5d501b3493\out\libcritical_section-fc5dfa5d501b3493.rmeta: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md
+
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md:

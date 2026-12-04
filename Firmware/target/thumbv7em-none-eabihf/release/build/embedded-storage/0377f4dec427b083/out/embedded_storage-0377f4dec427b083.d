@@ -1,0 +1,9 @@
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\thumbv7em-none-eabihf\release\build\embedded-storage/0377f4dec427b083\out\embedded_storage-0377f4dec427b083.d: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\iter.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\nor_flash.rs
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\thumbv7em-none-eabihf\release\build\embedded-storage/0377f4dec427b083\out\libembedded_storage-0377f4dec427b083.rlib: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\iter.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\nor_flash.rs
+
+C:\Users\kelvy\Documents\Engenharia de Computação\12º Periodo\Sistemas Embarcados\Trabalho Final\Teste1\g474-blink\target\thumbv7em-none-eabihf\release\build\embedded-storage/0377f4dec427b083\out\libembedded_storage-0377f4dec427b083.rmeta: C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\lib.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\iter.rs C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\nor_flash.rs
+
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\lib.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\iter.rs:
+C:\Users\kelvy\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\embedded-storage-0.3.2\src\nor_flash.rs:

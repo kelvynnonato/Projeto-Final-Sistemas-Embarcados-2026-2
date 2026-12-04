@@ -1,0 +1,2 @@
+cargo:rustc-link-arg=-Tlink.x
+cargo::rustc-link-arg-tests=-Tembedded-test.x
